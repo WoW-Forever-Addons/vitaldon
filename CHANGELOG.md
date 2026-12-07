@@ -1,5 +1,9 @@
 # Changes
 
+## 1.3.3
+
+- **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).
+
 ## 1.3.2
 
 - **One options window per addon:** the options button, the gear icon and `/vd` open only Vitaldon's own options. The game's AddOns list keeps a single button that leads there.
