@@ -90,6 +90,8 @@ local PAGES = {
     -- DonCore (Settings minor 6, ns.LookOption), still the boolean db.blizzLook
     ns.LookOption({ addon = "Vitaldon", note = L["The text on the unit frames does not change."],
       onChange = function() if ns.DiagReset then ns.DiagReset() end end }),
+    -- (01.01.2027) the note at the start of the game when a newer version is out (DonCore Settings 9, module Version)
+    ns.VersionOption({ addon = "Vitaldon" }),
   } },
   { title = "Units", tip = "Which of Blizzard's unit frames get Vitaldon's text.", items = {
     { header = "Unit frames" },
